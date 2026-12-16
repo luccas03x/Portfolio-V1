@@ -69,4 +69,4 @@ Como usar:
 
 A base desse portfólio é um projeto do canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto, feito durante a **Semana do Zero ao Programador Contratado**. Eu fiz acompanhando as aulas e depois personalizei com as minhas informações e os meus projetos. O layout e o código base vieram do material da aula.
 
-Esse é um projeto de estudo, sem fins comerciais.
+Esse é um projeto de estudo, com o intuito de divulgar meus projetos pessoais sem fins comerciais.
