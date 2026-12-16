@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-O **Portfólio V1** é um site feito com HTML, CSS e JavaScript. A base dele veio de um projeto do canal [Dev em Dobro](https://www.youtube.com/@DevemDobro), feito durante a **Semana do Zero ao Programador Contratado**, e foi o meu primeiro portfólio.
+O **Portfólio (Versão 1)** é um site feito com HTML, CSS e JavaScript. A base dele veio de um projeto do canal [Dev em Dobro](https://www.youtube.com/@DevemDobro), feito durante a **Semana do Zero ao Programador Contratado**, e foi o meu primeiro portfólio.
 
 Depois das aulas, eu personalizei ele do meu jeito: troquei os textos e a foto pelos meus, coloquei minhas redes sociais e preenchi a seção de projetos com os meus projetos pessoais e da escola, como a [Alloy](https://luccas03x.github.io/Alloy/), o [Andrade 3 Park](https://luccas03x.github.io/Andrade-3-Park/) e o [ASA](https://luccas03x.github.io/ASA/). Cada card leva para o site do projeto no GitHub Pages.
 
